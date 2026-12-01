@@ -2,7 +2,7 @@
 # Content recipe for the python mixin (descriptor: python.yaml). Exact version
 # in package.json, integrity hashes in package-lock.json. The .bin links are
 # relative and resolve inside /opt/pyright.
-FROM docker.io/library/node:26-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS build
+FROM docker.io/library/node:26-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS build
 COPY package.json package-lock.json /out/opt/pyright/
 RUN cd /out/opt/pyright \
  && npm ci --omit=dev --no-audit --no-fund \

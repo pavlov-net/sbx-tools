@@ -128,7 +128,7 @@ EOF
 # The workload has no node. Exact language server versions are in package.json,
 # integrity hashes in package-lock.json. The .bin links are relative and resolve
 # inside /opt/lsp.
-FROM docker.io/library/node:26-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS node
+FROM docker.io/library/node:26-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS node
 COPY package.json package-lock.json /out/opt/lsp/
 RUN cd /out/opt/lsp \
  && npm ci --omit=dev --no-audit --no-fund \
