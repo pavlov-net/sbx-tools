@@ -21,7 +21,7 @@ RUN curl -fsSL https://sh.rustup.rs -o /tmp/rustup-init.sh \
 FROM base AS extras
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=cargo-bins/cargo-binstall
-ARG CARGO_BINSTALL_VERSION=1.29.0
+ARG CARGO_BINSTALL_VERSION=1.31.0
 ARG CARGO_BINSTALL_SHA256_AMD64=c8e8f2b51819b8b58603d38419898a610b9e571182a3344afe5e728004c62609
 ARG CARGO_BINSTALL_SHA256_ARM64=0c68315ba8b896fdcade22d1b570466a5c0f042bf16f7ca7f45a1cec6b47157f
 # renovate: datasource=crate depName=cargo-cache
