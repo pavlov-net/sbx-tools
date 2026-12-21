@@ -3,7 +3,7 @@
 # toolchain live under /opt/rust, owned by the agent so `rustup update` and
 # `cargo install` work without root. The toolchain and the cargo extras are
 # separate stages so bumping one doesn't refetch the other.
-FROM docker.io/library/debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS base
+FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS base
 RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates curl \
  && rm -rf /var/lib/apt/lists/*
